@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#090909,#25002f,#47004f);
+    overflow:auto;
+}
+
+.birthday-container{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.banner{
+    width:90%;
+    max-width:800px;
+    border-radius:20px;
+    box-shadow:0 0 30px hotpink;
+    animation:zoom 3s infinite alternate;
+}
+
+.name{
+    font-family:'Great Vibes',cursive;
+    font-size:65px;
+    color:#ff8bc2;
+    margin-top:30px;
+}
+
+.message{
+    margin-top:20px;
+    font-size:22px;
+    color:white;
+}
+
+.nextBtn{
+
+    margin-top:40px;
+
+    padding:15px 45px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#ff4fa3;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    box-shadow:0 0 20px hotpink;
+
+    transition:.3s;
+}
+
+.nextBtn:hover{
+
+    transform:scale(1.1);
+
+}
+
+@keyframes zoom{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.05);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="birthday-container">
+
+<img src="images/birthday-banner.png" class="banner">
+
+<div class="name">
+Happy Birthday <span id="Navya">❤️</span>
+</div>
+
+<div class="message">
+
+May this birthday bring you endless happiness,<br>
+beautiful smiles and unforgettable moments.
+
+</div>
+
+<button class="nextBtn" onclick="location.href='slideshow.html'">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</body>
+
+</html>
